@@ -1,0 +1,14 @@
+*.swp
+*.venv
+*.pyc
+
+# Testing artifacts
+vars
+easyrsa
+openssl-easyrsa.cnf
+pki/
+*.example
+x509-types
+*.csr
+*.req
+*.key
