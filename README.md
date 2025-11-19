@@ -1,6 +1,9 @@
 # Easy-RSA.sh
 
-Tool for short-handing easyrsa with YAML definitions.
+Tool for short-handing easy-rsa with YAML definitions. Requires Easy RSA and python3 virtual environmnts with pip
+
+On Ubuntu install via `sudo apt-get install easy-rsa python3 python3-venv python3-pip`
+
 
 ## ersash.yaml
 
